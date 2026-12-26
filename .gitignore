@@ -1,0 +1,5 @@
+.env
+__pycache__/
+mcp_test/
+notebooks/
+test.py
